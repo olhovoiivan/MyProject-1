@@ -5,15 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3ff46d78-8932-4d1a-b3c2-50825cb0b8fb" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/MyProject-1.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/MyProject-1.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/schedule/static/schedule/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/schedule/static/schedule/style.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/schedule/templates/schedule/admin.html" beforeDir="false" afterPath="$PROJECT_DIR$/schedule/templates/schedule/admin.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/schedule/templates/schedule/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/schedule/templates/schedule/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/schedule/templates/schedule/teacher.html" beforeDir="false" afterPath="$PROJECT_DIR$/schedule/templates/schedule/teacher.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/schedule/templatetags/custom_filters.py" beforeDir="false" afterPath="$PROJECT_DIR$/schedule/templatetags/custom_filters.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/schedule/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/schedule/urls.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/schedule/utils.py" beforeDir="false" afterPath="$PROJECT_DIR$/schedule/utils.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
