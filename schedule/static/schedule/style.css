@@ -1,0 +1,38 @@
+body {
+  background-image: url('image/book.png'); /* Шлях до файлу */
+  background-repeat: no-repeat; /* Щоб не повторювати малюнок */
+  background-size: cover; /* Щоб малюнок покривав всю область */
+  background-position: center; /* Центрувати малюнок */
+  background-color: #green; /* Колір фону (якщо зображення не завантажиться) */
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.body_1 {
+  background-image: url('image/see.png'); /* Шлях до файлу */
+  background-repeat: no-repeat; /* Щоб не повторювати малюнок */
+  background-size: cover; /* Щоб малюнок покривав всю область */
+  background-position: center; /* Центрувати малюнок */
+  background-color: #green; /* Колір фону (якщо зображення не завантажиться) */
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.body_2 {
+  background-image: url('image/san.png'); /* Шлях до файлу */
+  background-repeat: no-repeat; /* Щоб не повторювати малюнок */
+  background-size: cover; /* Щоб малюнок покривав всю область */
+  background-position: center; /* Центрувати малюнок */
+  background-color: #green; /* Колір фону (якщо зображення не завантажиться) */
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
